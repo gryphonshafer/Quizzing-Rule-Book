@@ -33,14 +33,14 @@ Bible Quizzing meets consist of a series of quizzes, which themselves consist of
 
 | Season    | Material Scope References                     | Style     |
 |-----------|-----------------------------------------------|-----------|
-| 2020-2021 | Matthew 1:18-25, 2-12, 14-22, 26-28           | Narrative |
-| 2021-2022 | Romans, James                                 | Epistle   |
-| 2022-2023 | Acts 1-20                                     | Narrative |
-| 2023-2024 | Galatians, Ephesians, Philippians, Colossians | Epistle   |
-| 2024-2025 | Luke 1-3:23, 9-11, 13-19, 21-24               | Narrative |
-| 2025-2026 | 1 Corinthians, 2 Corinthians                  | Epistle   |
-| 2026-2027 | John                                          | Narrative |
 | 2027-2028 | Hebrews, 1 Peter, 2 Peter                     | Epistle   |
+| 2028-2029 | Matthew 1:18-25, 2-12, 14-22, 26-28           | Narrative |
+| 2029-2030 | Romans, James                                 | Epistle   |
+| 2030-2031 | Acts 1-20                                     | Narrative |
+| 2031-2032 | Galatians, Ephesians, Philippians, Colossians | Epistle   |
+| 2032-2033 | Luke 1-3:23, 9-11, 13-19, 21-24               | Narrative |
+| 2033-2034 | 1 Corinthians, 2 Corinthians                  | Epistle   |
+| 2034-2035 | John                                          | Narrative |
 
 ### Interrogative Words
 
